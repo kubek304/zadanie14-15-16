@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+
+<head>
+    <meta charset="utf-8">
+    <title> formularz_Wyrwa </title>
+</head>
+
+<body bgcolor="#FFFFFF">
+<center><h1> Formularz do pracy </h1></center>
+
+<form enctype="text/plain" action="mailto:mkryniew@wp.pl" subject="formularz_dane" method="Post">
+<TABLE>
+
+    <!-- WIERSZ 1: dane osobowe | dodatkowe godziny -->
+    <TR height="200">
+        <TD width="500">
+            <b>Imię</b> &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp<input name="imie" size="22">
+            <br><br>
+            <b>Drugie imię</b>&nbsp &nbsp<input name="drugie" size="16">
+            <br><br>
+            <b>Nazwisko</b> &nbsp &nbsp &nbsp<input name="nazwisko" size="30">
+            <br><br>
+            <b>e-mail</b> &nbsp &nbsp &nbsp &nbsp &nbsp<input type="email" name="email" size="40">
+        </TD>
+        <TD width="500" valign="top">
+            <b><font size="4">Dodatkowe godziny</font></b>
+            <br><br>
+            <input type="checkbox" name="godziny" value="tak"> Tak
+            <br><br>
+            <input type="checkbox" name="godziny" value="nie"> Nie
+        </TD>
+    </TR>
+
+    <!-- WIERSZ 2: adres | dodatkowe informacje -->
+    <TR height="200">
+        <TD>
+            <b><font size="4">Adres zamieszkania:</font></b>
+            <br><br>
+            <b>Miasto</b> &nbsp &nbsp &nbsp &nbsp &nbsp<input name="miasto" size="15">
+            <br><br>
+            <b>Województwo</b> &nbsp<input name="wojewodztwo" size="20">
+        </TD>
+        <TD valign="top">
+            <b><font size="4">Dodatkowe informacje<br>o tobie</font></b>
+            <br><br>
+            <textarea name="info" rows="10" cols="40"></textarea>
+        </TD>
+    </TR>
+
+    <!-- WIERSZ 3: transport | chęć do pracy -->
+    <TR height="250">
+        <TD valign="top">
+            <b><font size="4">Transport do pracy:</font></b>
+            <br><br>
+            <input type="radio" name="transport" value="auto"> Auto
+            <br><br>
+            <input type="radio" name="transport" value="autobus"> Autobus
+            <br><br>
+            <input type="radio" name="transport" value="tramwaj"> Tramwaj
+        </TD>
+        <TD valign="top">
+            <b><font size="4">Chęć do pracy</font></b>
+            <br><br>
+            <input type="range" name="chec" min="0" max="100" step="25" list="podzialka">
+            <datalist id="podzialka">
+                <option value="0" label="0%">
+                <option value="25" label="25%">
+                <option value="50" label="50%">
+                <option value="75" label="75%">
+                <option value="100" label="100%">
+            </datalist>
+            <br>
+            0% &nbsp &nbsp 25% &nbsp &nbsp 50% &nbsp &nbsp 75% &nbsp &nbsp 100%
+            <br><br><br>
+            <font size="4">kolor tła <u>#ff0000</u></font>
+        </TD>
+    </TR>
+
+    <!-- WIERSZ 4: co robisz po pracy -->
+    <TR height="250">
+        <TD valign="top">
+            <b><font size="4">Co robisz po pracy?</font></b>
+            <br><br>
+            <input type="checkbox" name="po_pracy" value="spanie"> spanie
+            <br><br>
+            <input type="checkbox" name="po_pracy" value="trening"> trening
+            <br><br>
+            <input type="checkbox" name="po_pracy" value="spacer"> spacer
+            <br><br>
+            <input type="checkbox" name="po_pracy" value="inne"> inne
+        </TD>
+        <TD></TD>
+    </TR>
+
+    <!-- WIERSZ 5: przyciski -->
+    <TR height="100">
+        <TD colspan="2" align="center">
+            <input type="button" value="Zapisz" onclick="alert('Dane zostały zapisane')">
+            &nbsp &nbsp &nbsp
+            <input type="submit" value="Wyślij">
+            &nbsp &nbsp &nbsp
+            <input type="reset" value="Wyczyść">
+        </TD>
+    </TR>
+
+</TABLE>
+</form>
+
+<A HREF="index.html"> Wróć </A>
+
+</body>
+</html>
